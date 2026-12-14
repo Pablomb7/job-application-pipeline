@@ -1,0 +1,34 @@
+[
+  {
+    "id": "acme-da-01",
+    "title": "Junior Data Analyst",
+    "company": "Acme Insurance",
+    "location": "Madrid (hybrid)",
+    "source": "example",
+    "description": "Entry-level role in our pricing team. You will work with SQL and Python (pandas) to build reports, run A/B testing and present results in Power BI. English required."
+  },
+  {
+    "id": "nova-ds-02",
+    "title": "Data Scientist Intern (Prácticas)",
+    "company": "Nova Energy",
+    "location": "Madrid, presencial",
+    "source": "example",
+    "description": "Prácticas en el equipo de forecasting de demanda: series temporales, machine learning con Python y scikit-learn, despliegue con Docker en AWS. Inglés valorable."
+  },
+  {
+    "id": "orbit-de-03",
+    "title": "Senior Data Engineer",
+    "company": "Orbit Bank",
+    "location": "Remote",
+    "source": "example",
+    "description": "Senior role, 5+ years building pipelines with Scala, Spark, Kafka, Airflow and Snowflake on Kubernetes. Fluent German required."
+  },
+  {
+    "id": "pixel-bi-04",
+    "title": "BI Consultant",
+    "company": "Pixel Consulting",
+    "location": "Madrid",
+    "source": "example",
+    "description": "Junior consultant for client dashboards in Tableau and Looker, with SQL on BigQuery. Spanish and English."
+  }
+]

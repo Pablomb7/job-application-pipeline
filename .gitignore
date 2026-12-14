@@ -9,6 +9,6 @@ dist/
 build/
 # personal data and outputs never go to the repository
 profile.yaml
-offers/
-letters/
+/offers/
+/letters/
 *.db
