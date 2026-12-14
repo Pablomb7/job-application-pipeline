@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+dist/
+build/
+# personal data and outputs never go to the repository
+profile.yaml
+offers/
+letters/
+*.db

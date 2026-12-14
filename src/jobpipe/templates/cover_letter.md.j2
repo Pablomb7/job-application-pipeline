@@ -1,0 +1,24 @@
+{{ profile.name }} · {{ profile.email }} · {{ profile.location }}
+{{ today }}
+
+{{ offer.company }} — {{ offer.title }}
+
+Dear hiring team,
+
+I am applying for the {{ offer.title }} position at {{ offer.company }}. I am {{ profile.headline }}.
+{% if skills %}
+
+The role asks for {{ skills | join(", ") }}, which I use in my work and studies.
+{% endif %}
+{% for h in highlights %}
+- {{ h }}
+{% endfor %}
+{% if gaps %}
+
+{{ gaps }}
+{% endif %}
+
+I am available to start immediately and would welcome the chance to discuss how I can contribute.
+
+Kind regards,
+{{ profile.name }}

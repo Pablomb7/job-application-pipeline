@@ -1,0 +1,29 @@
+# Example profile (fictional). Copy it to profile.yaml and replace with your own data.
+# profile.yaml is git-ignored, so personal data never reaches the repository.
+name: Alex Example
+email: alex@example.com
+location: Madrid, Spain
+headline: a physics graduate and MSc student in data science
+target_roles: [Data Analyst, Data Scientist, Business Analyst]
+preferred_modes: [onsite, hybrid, remote]
+accepted_seniority: [internship, junior]
+languages:
+  spanish: native
+  english: B2
+skills:
+  - { name: python, level: strong, aliases: [pandas, numpy] }
+  - { name: sql, level: working, aliases: [postgresql] }
+  - { name: spark, level: working }
+  - { name: kafka, level: working }
+  - { name: machine learning, level: working, aliases: [scikit-learn] }
+  - { name: statistics, level: strong, aliases: [a/b testing, time series] }
+  - { name: git, level: working }
+  - { name: docker, level: working }
+  - { name: aws, level: working }
+  - { name: power bi, level: basic }
+highlights:
+  - "Cut a forecast model's mean absolute error by 13.5% against the baseline in my final-year project."
+  - "Analysed 70 years of climate data and wrote reports for non-technical readers."
+forbidden_phrases:
+  - "until June 2027"
+  - "expert in power bi"
