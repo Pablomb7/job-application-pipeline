@@ -13,7 +13,7 @@ from datetime import date
 
 from jinja2 import Environment, PackageLoader, StrictUndefined
 
-from .extract import DEFAULT_SKILL_VOCABULARY, find_skills
+from .extract import DEFAULT_SKILL_VOCABULARY, display_name, find_skills
 from .models import Match, Offer, Profile
 
 _env = Environment(
@@ -22,6 +22,11 @@ _env = Environment(
     trim_blocks=True,
     lstrip_blocks=True,
 )
+_env.filters["display"] = lambda terms: [display_name(t) for t in terms]
+
+
+def _join(items: list[str]) -> str:
+    return items[0] if len(items) == 1 else ", ".join(items[:-1]) + " and " + items[-1]
 
 
 @dataclass
@@ -47,9 +52,11 @@ def gap_sentence(match: Match) -> str:
     """The one place where skills the candidate lacks may be named: as gaps."""
     if not match.missing_skills:
         return ""
+    names = [display_name(s) for s in match.missing_skills]
+    pronoun = "it" if len(names) == 1 else "them"
     return (
-        f"I have not yet worked with {', '.join(match.missing_skills)}, "
-        "and I would be glad to learn it quickly on the job."
+        f"I have not yet worked with {_join(names)}, "
+        f"and I would be glad to learn {pronoun} quickly on the job."
     )
 
 

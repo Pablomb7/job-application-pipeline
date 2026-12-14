@@ -58,6 +58,37 @@ DEFAULT_SKILL_VOCABULARY: tuple[str, ...] = (
     "data visualization",
 )
 
+_DISPLAY_NAMES = {
+    "sql": "SQL",
+    "r": "R",
+    "aws": "AWS",
+    "gcp": "GCP",
+    "etl": "ETL",
+    "nlp": "NLP",
+    "llm": "LLMs",
+    "dbt": "dbt",
+    "numpy": "NumPy",
+    "pytorch": "PyTorch",
+    "c++": "C++",
+    "power bi": "Power BI",
+    "postgresql": "PostgreSQL",
+    "mongodb": "MongoDB",
+    "bigquery": "BigQuery",
+    "tensorflow": "TensorFlow",
+    "scikit-learn": "scikit-learn",
+    "a/b testing": "A/B testing",
+    "git": "Git",
+    "matlab": "MATLAB",
+}
+
+
+def display_name(term: str) -> str:
+    """Human-readable spelling of a vocabulary term, for generated documents."""
+    if term in _DISPLAY_NAMES:
+        return _DISPLAY_NAMES[term]
+    return term if " " in term else term.capitalize()
+
+
 _SENIORITY_PATTERNS: list[tuple[Seniority, str]] = [
     (Seniority.INTERNSHIP, r"\b(intern(ship)?|pr[aá]cticas|becari[oa]|trainee|graduate program)\b"),
     (Seniority.SENIOR, r"\b(senior|sr\.?|lead|principal|5\+? (years|años))\b"),

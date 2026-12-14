@@ -26,7 +26,8 @@ def test_check_blocks_unowned_skill(profile):
 def test_gaps_are_named_honestly_and_pass_the_check(offers, profile):
     offer = next(o for o in offers if o.id == "pixel-bi-04")
     text = draft_letter(offer, score(offer, profile), profile)
-    assert "I have not yet worked with" in text and "tableau" in text
+    assert "I have not yet worked with BigQuery, Looker and Tableau" in text
+    assert "learn them" in text
 
 
 def test_tampered_claim_is_caught(offers, profile, monkeypatch):

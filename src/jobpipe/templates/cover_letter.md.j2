@@ -8,7 +8,7 @@ Dear hiring team,
 I am applying for the {{ offer.title }} position at {{ offer.company }}. I am {{ profile.headline }}.
 {% if skills %}
 
-The role asks for {{ skills | join(", ") }}, which I use in my work and studies.
+The role asks for {{ skills | display | join(", ") }}, which I use in my work and studies.
 {% endif %}
 {% for h in highlights %}
 - {{ h }}
